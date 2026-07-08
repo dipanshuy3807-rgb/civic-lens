@@ -1,0 +1,14 @@
+bcrypt
+certifi
+PyJWT
+email-validator
+mangum
+fastapi
+uvicorn[standard]
+SQLAlchemy
+python-dotenv
+psycopg2-binary
+python-multipart
+Pillow
+pytesseract
+PyMuPDF
